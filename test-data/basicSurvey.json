@@ -1,0 +1,23 @@
+{
+  "surveyModel": "Basic Survey",
+  "aiDescription": "Basic survey focused on gathering feedback about technology platforms, usability, performance, and user satisfaction across digital products",
+  "surveyDetails": {
+    "surveyTitle": "Daily updates, Technology & Innovations, Customer experience",
+    "surveyDescription": "Share your experience with our healthcare newsletter covering medical breakthroughs, wellness tips, and industry news. Help us deliver content that matters to healthcare professionals.",
+    "surveyType": "Customer Feedback"
+  },
+  "surveyCategory": "Technology & Innovation",
+  "estimatedDurationMinutes": 8,
+  "rewardType": "Points",
+  "rewardPoints": 75,
+  "maximumResponses": 1000,
+  "mood": "Happy",
+  "startDate": "2024-02-01",
+  "endDate": "2024-03-31",
+  "bannerDescription": "Respondents will experience interactive game-style questions with points and animations instead of the standard survey UI.",
+  "setlURL": "https://www.healthcareweeklydigest.com/feedback",
+  "demographicSet": {
+    "name": "Healthcare Professionals Demographics",
+    "description": "Demographic profiling of medical practitioners, nurses, and healthcare administrators subscribing to medical newsletters"
+  }
+}
